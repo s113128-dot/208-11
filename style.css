@@ -1,0 +1,28 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #282c34;
+    color: #ffffff;
+    font-family: 'Arial', sans-serif;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+canvas {
+    border: 2px solid #61dafb;
+    background-color: #000000;
+    display: block;
+}
+
+.controls {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 0.9em;
+    color: #cccccc;
+}
